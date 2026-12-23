@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amity University Online Programmes | Independent Admission Counselling</title>
+  <meta name="description" content="Explore Amity Online UG &amp; PG programmes with independent admission counselling for MBA, MCA, MSc, BBA, BCA, BCom, and BA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
+</head>
+<body>
+  <!-- Header: Amity University Online Logo on Clean White Pill -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Amity University Online Programmes Home">
+        <span class="header-amity-wrap">
+          <img
+            src="./assets/amity-online-logo.png"
+            alt="Amity University Online"
+            class="brand-logo-primary"
+            width="110"
+            height="36"
+          />
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#highlights" data-nav="highlights">Official Details</a>
+        <a href="#counselling-section" data-nav="counselling-section">Free Counselling</a>
+        <a href="#programmes" data-nav="programmes">Programmes</a>
+        <a href="#admission-process" data-nav="admission-process">Admission Guide</a>
+        <a href="#contact" data-nav="contact">Contact Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+918748034720" class="header-phone" aria-label="Call Counselling Desk at +91 87480 34720">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span>+91 87480 34720</span>
+        </a>
+
+        <a href="#counselling-form" class="btn btn-amity-gold btn-sm header-cta">
+          <span>Free Counselling</span>
+        </a>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#highlights">Official Details</a>
+        <a href="#counselling-section">Free Counselling</a>
+        <a href="#programmes">Programmes</a>
+        <a href="#admission-process">Admission Guide</a>
+        <a href="#contact">Contact Us</a>
+        <a href="tel:+918748034720">Call: +91 87480 34720</a>
+        <a href="https://wa.me/918431867374?text=Hi%2C%20I%20would%20like%20admission%20guidance%20for%20Amity%20Online%20programmes." target="_blank" rel="noopener noreferrer">WhatsApp: +91 84318 67374</a>
+        <a href="#counselling-form" class="btn btn-amity-gold btn-block">Free Counselling</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section (Campus Image + Soft Text Shadow) -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <h1 id="hero-heading" class="hero-title" data-reveal="up">
+            Advance. Excel. Succeed.
+          </h1>
+
+          <div class="hero-accent-line" aria-hidden="true"></div>
+
+          <p class="hero-subtitle" data-reveal="up" data-reveal-delay="60">
+            Explore Career-Centric Higher Education
+          </p>
+
+          <!-- Countdown: inline with hero texts on mobile/tablet; bottom-right on desktop -->
+          <div class="hero-countdown-inline" aria-label="Counselling Slot Countdown" data-reveal="up" data-reveal-delay="90">
+            <span class="hero-countdown-inline__label">Applications Closing Soon</span>
+            <div class="countdown-timer" role="timer" aria-live="off">
+              <div class="countdown-unit">
+                <span class="countdown-box" id="cd-days">05</span>
+                <span class="countdown-label">DAYS</span>
+              </div>
+              <span class="countdown-sep" aria-hidden="true">:</span>
+              <div class="countdown-unit">
+                <span class="countdown-box" id="cd-hours">00</span>
+                <span class="countdown-label">HRS</span>
+              </div>
+              <span class="countdown-sep" aria-hidden="true">:</span>
+              <div class="countdown-unit">
+                <span class="countdown-box" id="cd-mins">00</span>
+                <span class="countdown-label">MIN</span>
+              </div>
+              <span class="countdown-sep" aria-hidden="true">:</span>
+              <div class="countdown-unit">
+                <span class="countdown-box" id="cd-secs">00</span>
+                <span class="countdown-label">SEC</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-ctas" data-reveal="up" data-reveal-delay="120">
+            <a href="#counselling-form" class="btn btn-amity-gold btn-lg">Free Counselling</a>
+            <a href="#programmes" class="btn btn-hero-outline btn-lg">Explore Programmes</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Overlapping 4 Amity Navy & Gold Credential Cards -->
+    <section class="highlights-overlap-section" id="highlights" aria-labelledby="highlights-heading">
+      <div class="container">
+        <h2 id="highlights-heading" class="sr-only">Official Programme Credentials &amp; Features</h2>
+        <div class="metrics-grid metrics-grid--overlap">
+          <article class="metric-card metric-card--amity metric-badge" data-reveal="up" data-reveal-delay="0">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="m9 12 2 2 4-4" />
+              </svg>
+            </div>
+            <h3>Accreditation &amp; Approvals</h3>
+          </article>
+
+          <article class="metric-card metric-card--amity metric-badge" data-reveal="up" data-reveal-delay="80">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" />
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" />
+                <path d="M4 22h16" />
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22" />
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22" />
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z" />
+              </svg>
+            </div>
+            <h3>Official Rankings</h3>
+          </article>
+
+          <article class="metric-card metric-card--amity metric-badge" data-reveal="up" data-reveal-delay="160">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="2" />
+                <rect x="9" y="9" width="6" height="6" />
+                <path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2" />
+              </svg>
+            </div>
+            <h3>AI Features &amp; USPs</h3>
+          </article>
+
+          <article class="metric-card metric-card--amity metric-badge" data-reveal="up" data-reveal-delay="240">
+            <div class="metric-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3>Scholarships &amp; Support</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dedicated Counselling Form Section (Shifted out of Hero) -->
+    <section class="section section-alt" id="counselling-section" aria-labelledby="counselling-heading">
+      <div class="container counselling-grid">
+        <div class="counselling-info" data-reveal="up">
+          <span class="section-eyebrow">Independent Education Aggregator</span>
+          <h2 id="counselling-heading">Free Counselling for Amity Online Programmes</h2>
+          <p class="counselling-lead">
+            Get transparent, one-on-one guidance across undergraduate and postgraduate programmes before you apply.
+          </p>
+
+          <ul class="counselling-points">
+            <li>
+              <span class="point-check" aria-hidden="true">&#10003;</span>
+              <span>Compare all 7 UG &amp; PG online degree options</span>
+            </li>
+            <li>
+              <span class="point-check" aria-hidden="true">&#10003;</span>
+              <span>Verify official fee schedules, eligibility &amp; deadlines</span>
+            </li>
+            <li>
+              <span class="point-check" aria-hidden="true">&#10003;</span>
+              <span>Direct support via Call, WhatsApp, or Email</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="lead-card" id="counselling-form" aria-labelledby="form-heading" data-reveal="up" data-reveal-delay="100">
+          <div class="lead-card__accent-bar" aria-hidden="true"></div>
+          <div class="lead-card__inner">
+            <div class="lead-card__header">
+              <span class="lead-card__eyebrow">Free Admission Guidance &bull; UG &amp; PG</span>
+              <h3 id="form-heading">Connect with Our Experts</h3>
+            </div>
+
+            <form id="admission-form" class="lead-form" novalidate>
+              <div class="form-group">
+                <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                <input type="text" id="full-name" name="fullName" placeholder="Enter your full name" required autocomplete="name" />
+                <span class="field-error" id="error-full-name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone / WhatsApp Number <span aria-hidden="true">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="+91 98XXXXXXXX" required autocomplete="tel" />
+                  <span class="field-error" id="error-phone" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+                  <span class="field-error" id="error-email" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="programme">Preferred Programme <span aria-hidden="true">*</span></label>
+                  <select id="programme" name="programme" required>
+                    <option value="">Select a programme</option>
+                    <optgroup label="Postgraduate (PG)">
+                      <option value="Online MBA">Amity Online MBA</option>
+                      <option value="Online MCA">Amity Online MCA</option>
+                      <option value="Online MSc">Amity Online MSc</option>
+                    </optgroup>
+                    <optgroup label="Undergraduate (UG)">
+                      <option value="Online BBA">Amity Online BBA</option>
+                      <option value="Online BCA">Amity Online BCA</option>
+                      <option value="Online BCom">Amity Online BCom</option>
+                      <option value="Online BA">Amity Online BA</option>
+                    </optgroup>
+                  </select>
+                  <span class="field-error" id="error-programme" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="city">City / State</label>
+                  <input type="text" id="city" name="city" placeholder="e.g., Bengaluru, Karnataka" autocomplete="address-level2" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label-inline">Preferred Contact Channel</span>
+                <div class="channel-pills" role="radiogroup" aria-label="Preferred Contact Channel">
+                  <label class="channel-pill">
+                    <input type="radio" name="contactChannel" value="Phone Call" checked />
+                    <span>Phone Call</span>
+                  </label>
+                  <label class="channel-pill">
+                    <input type="radio" name="contactChannel" value="WhatsApp" />
+                    <span>WhatsApp</span>
+                  </label>
+                  <label class="channel-pill">
+                    <input type="radio" name="contactChannel" value="Email" />
+                    <span>Email</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="consent" name="consent" required />
+                  <span>
+                    I authorise admission counsellors to contact me.
+                  </span>
+                </label>
+                <span class="field-error" id="error-consent" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </form>
+
+            <div id="form-success" class="form-success" hidden role="status" aria-live="polite">
+              <div class="form-success__icon" aria-hidden="true">&#10003;</div>
+              <h3>Request Received</h3>
+              <p id="form-success-message">
+                Thank you. An admission counsellor will contact you shortly with official programme details and application support.
+              </p>
+              <button type="button" id="reset-form-btn" class="btn btn-outline btn-sm">Submit Another Enquiry</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Programmes Section (All UG & PG Programmes) -->
+    <section class="section" id="programmes" aria-labelledby="programmes-heading">
+      <div class="container">
+        <div class="section-header section-header--split" data-reveal="up">
+          <div>
+            <span class="section-eyebrow">Apply for Amity Online</span>
+            <h2 id="programmes-heading">Undergraduate &amp; Postgraduate Programmes</h2>
+            <p>Filter, search, or select up to 3 programmes to compare verified duration, eligibility, and fee slots side-by-side.</p>
+          </div>
+
+          <div class="programme-controls">
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.3-4.3" />
+              </svg>
+              <input
+                type="search"
+                id="programme-search"
+                placeholder="Search MBA, BCA, Commerce..."
+                aria-label="Search programmes"
+              />
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter programmes by degree level">
+              <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All <span class="tab-count">7</span></button>
+              <button type="button" class="filter-tab" data-filter="pg" role="tab" aria-selected="false"><span class="tab-label-full">Postgraduate</span><span class="tab-label-short">PG</span> <span class="tab-count">3</span></button>
+              <button type="button" class="filter-tab" data-filter="ug" role="tab" aria-selected="false"><span class="tab-label-full">Undergraduate</span><span class="tab-label-short">UG</span> <span class="tab-count">4</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="programmes-grid" id="programmes-grid">
+          <!-- PG: MBA -->
+          <article class="prog-card" id="card-mba" data-level="pg" data-programme="Online MBA" data-keywords="mba master business administration management finance marketing hr postgraduate" data-reveal="up" data-reveal-delay="0">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--pg">Postgraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online MBA" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online MBA</h3>
+            <p class="prog-summary">Master of Business Administration designed for graduates and working professionals seeking management specialisations.</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration, e.g., 2 Years / 4 Semesters]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Specialisations &amp; AI Features]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online MBA">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- PG: MCA -->
+          <article class="prog-card" id="card-mca" data-level="pg" data-programme="Online MCA" data-keywords="mca master computer applications software cloud tech postgraduate" data-reveal="up" data-reveal-delay="60">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--pg">Postgraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online MCA" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online MCA</h3>
+            <p class="prog-summary">Master of Computer Applications focusing on software engineering, cloud, data, and modern computing stacks.</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Specialisations &amp; AI Features]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online MCA">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- PG: MSc -->
+          <article class="prog-card" id="card-msc" data-level="pg" data-programme="Online MSc" data-keywords="msc master science data science analytics postgraduate" data-reveal="up" data-reveal-delay="120">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--pg">Postgraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online MSc" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online MSc</h3>
+            <p class="prog-summary">Master of Science track (including approved Data Science / domain streams per latest official catalogue).</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Streams &amp; AI Features]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online MSc">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- UG: BBA -->
+          <article class="prog-card" id="card-bba" data-level="ug" data-programme="Online BBA" data-keywords="bba bachelor business administration management undergraduate 10+2" data-reveal="up" data-reveal-delay="180">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--ug">Undergraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online BBA" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online BBA</h3>
+            <p class="prog-summary">Bachelor of Business Administration building foundational management, finance, and marketing capabilities.</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration, e.g., 3 Years / 6 Semesters]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official 10+2 Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Tracks &amp; Product USPs]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online BBA">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- UG: BCA -->
+          <article class="prog-card" id="card-bca" data-level="ug" data-programme="Online BCA" data-keywords="bca bachelor computer applications programming software undergraduate 10+2" data-reveal="up" data-reveal-delay="0">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--ug">Undergraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online BCA" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online BCA</h3>
+            <p class="prog-summary">Bachelor of Computer Applications covering programming, databases, web development, and emerging tech tracks.</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official 10+2 Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Tracks &amp; AI Features]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online BCA">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- UG: BCom -->
+          <article class="prog-card" id="card-bcom" data-level="ug" data-programme="Online BCom" data-keywords="bcom bachelor commerce accounting finance taxation undergraduate 10+2" data-reveal="up" data-reveal-delay="60">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--ug">Undergraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online BCom" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online BCom</h3>
+            <p class="prog-summary">Bachelor of Commerce covering accounting, taxation, corporate law, and modern financial analytics.</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official 10+2 Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Tracks &amp; Product USPs]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online BCom">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- UG: BA -->
+          <article class="prog-card" id="card-ba" data-level="ug" data-programme="Online BA" data-keywords="ba bachelor arts humanities liberal undergraduate 10+2" data-reveal="up" data-reveal-delay="120">
+            <div class="prog-card__top">
+              <span class="level-badge level-badge--ug">Undergraduate</span>
+              <label class="compare-check">
+                <input type="checkbox" class="js-compare-toggle" value="Online BA" />
+                <span>Compare</span>
+              </label>
+            </div>
+            <h3>Amity Online BA</h3>
+            <p class="prog-summary">Bachelor of Arts offering flexible humanities and liberal arts study paths tailored for online learners.</p>
+            <dl class="prog-specs">
+              <div>
+                <dt>Duration</dt>
+                <dd data-field="duration">[Insert Approved Duration]</dd>
+              </div>
+              <div>
+                <dt>Eligibility</dt>
+                <dd data-field="eligibility">[Insert Official 10+2 Eligibility Criteria]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Programme Fee</dt>
+                <dd data-field="fee">[Insert Official Approved Fee &amp; EMI Plan]</dd>
+              </div>
+              <div class="spec-collapsible" hidden>
+                <dt>Specialisations / USPs</dt>
+                <dd data-field="usps">[Insert Approved Tracks &amp; Product USPs]</dd>
+              </div>
+            </dl>
+            <button type="button" class="spec-expand-btn js-expand-specs" aria-expanded="false">
+              <span>Show Fee &amp; Specialisations</span>
+              <span class="spec-expand-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="prog-card__footer">
+              <button type="button" class="btn btn-primary btn-sm btn-block js-select-prog" data-programme="Online BA">
+                <span>Get Admission Guidance</span>
+                <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state" id="programmes-empty" hidden>
+          <p>No programmes matched your search. Try clearing the search box or switching the degree filter.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="reset-search-btn">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Admission Process & Frequently Asked Questions Section -->
+    <section class="section section-alt" id="admission-process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header" data-reveal="up">
+          <span class="section-eyebrow">Step-by-Step Guidance</span>
+          <h2 id="process-heading">How Online Degree Enrolment Works</h2>
+          <p>
+            From comparing degree tracks to submitting your application, our counselling desk supports learners independently at every step.
+          </p>
+        </div>
+
+        <div class="process-steps-grid">
+          <article class="process-step-card" data-reveal="up" data-reveal-delay="0">
+            <span class="process-step-num">01</span>
+            <h3>Shortlist Your Degree</h3>
+            <p>Compare undergraduate and postgraduate online tracks (MBA, MCA, MSc, BBA, BCA, BCom, BA) based on your career path.</p>
+          </article>
+
+          <article class="process-step-card" data-reveal="up" data-reveal-delay="70">
+            <span class="process-step-num">02</span>
+            <h3>Free 1-on-1 Counselling</h3>
+            <p>Speak with our counsellors via Call or WhatsApp to review official eligibility criteria, semester fee plans, and intake dates.</p>
+          </article>
+
+          <article class="process-step-card" data-reveal="up" data-reveal-delay="140">
+            <span class="process-step-num">03</span>
+            <h3>Application &amp; Document Help</h3>
+            <p>Get guided assistance organising academic transcripts and completing your online registration form accurately.</p>
+          </article>
+
+          <article class="process-step-card" data-reveal="up" data-reveal-delay="210">
+            <span class="process-step-num">04</span>
+            <h3>University Verification</h3>
+            <p>Track status updates while final eligibility checks, document approval, and academic enrolment are completed by the university.</p>
+          </article>
+        </div>
+
+        <div class="faq-block" data-reveal="up">
+          <div class="faq-block__header">
+            <span class="section-eyebrow">Learner Questions Answered</span>
+            <h3>Frequently Asked Questions</h3>
+          </div>
+
+          <div class="faq-list" id="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>What is this counselling desk’s relationship with Amity Online?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>We are not direct partners and we are aggregators. This platform offers independent admission counselling and application assistance, while all academic delivery, examinations, and final admission approvals rest with the university.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Is there any counselling or consultation fee?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>No. Programme comparison, eligibility checks, and admission guidance from our counsellors are 100% free for prospective learners.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>How do I get verified fees, scholarships, and syllabus details?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>Submit the counselling form or reach out on Call (+91 87480 34720) or WhatsApp (+91 84318 67374) and our team will share the latest official university fee schedules and brochure details.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Does counselling guarantee admission or job placement?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>No. Admission depends strictly on meeting official university eligibility requirements, and neither our counselling desk nor online programmes guarantee placements or specific salary packages.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Are these programmes suitable for working professionals?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>Yes. Online undergraduate and postgraduate degree formats are structured for flexible remote learning alongside full-time work or other commitments.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>How soon will a counsellor reach out after I book a slot?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>Our counselling desk responds via your preferred contact channel (Phone Call, WhatsApp, or Email) promptly, or you can tap the Call or WhatsApp icon to connect directly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-band" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div data-reveal="up">
+          <span class="section-eyebrow section-eyebrow--light">Counselling Desk</span>
+          <h2 id="contact-heading">Talk to our Admission Counsellors</h2>
+          <p>
+            Need help choosing between MBA, MCA, MSc, BBA, BCA, BCom, or BA? Reach our counselling desk directly using the contact channels below.
+          </p>
+        </div>
+
+        <div class="contact-cards" data-reveal="up" data-reveal-delay="100">
+          <a href="tel:+918748034720" class="contact-card">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </span>
+            <span class="contact-card__meta">
+              <span class="contact-card__label">Phone</span>
+              <span class="contact-card__value">+91 87480 34720</span>
+            </span>
+          </a>
+
+          <a href="https://wa.me/918431867374?text=Hi%2C%20I%20would%20like%20admission%20guidance%20for%20Amity%20Online%20programmes." target="_blank" rel="noopener noreferrer" class="contact-card">
+            <span class="contact-card__icon contact-card__icon--wa" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.28 2.3 1.42.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+              </svg>
+            </span>
+            <span class="contact-card__meta">
+              <span class="contact-card__label">WhatsApp</span>
+              <span class="contact-card__value">+91 84318 67374</span>
+            </span>
+          </a>
+
+          <a href="mailto:careeradvisor@megaryse.com" class="contact-card">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </span>
+            <span class="contact-card__meta">
+              <span class="contact-card__label">Email</span>
+              <span class="contact-card__value">careeradvisor@megaryse.com</span>
+            </span>
+          </a>
+
+          <div class="contact-card">
+            <span class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </span>
+            <span class="contact-card__meta">
+              <span class="contact-card__label">Office</span>
+              <span class="contact-card__value">Bengaluru, India</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modern Multi-Column Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <div class="footer-logo-wrap">
+            <img src="./assets/amity-online-logo.png" alt="Amity University Online" width="110" height="36" />
+          </div>
+          <p class="footer-disclosure">
+            <strong>Disclaimer:</strong> We are not direct partners and we are aggregators. Independent admission counselling by MegaRyse EduCntr.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Programmes</h4>
+          <ul class="footer-list">
+            <li><a href="#programmes" class="js-footer-prog" data-filter="pg" data-card="card-mba">Amity Online MBA</a></li>
+            <li><a href="#programmes" class="js-footer-prog" data-filter="pg" data-card="card-mca">Amity Online MCA</a></li>
+            <li><a href="#programmes" class="js-footer-prog" data-filter="pg" data-card="card-msc">Amity Online MSc</a></li>
+            <li><a href="#programmes" class="js-footer-prog" data-filter="ug" data-card="card-bba">Amity Online BBA</a></li>
+            <li><a href="#programmes" class="js-footer-prog" data-filter="ug" data-card="card-bca">Amity Online BCA</a></li>
+            <li><a href="#programmes" class="js-footer-prog" data-filter="ug" data-card="card-bcom">Amity Online BCom</a></li>
+            <li><a href="#programmes" class="js-footer-prog" data-filter="ug" data-card="card-ba">Amity Online BA</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-list">
+            <li><a href="#highlights">Official Details</a></li>
+            <li><a href="#counselling-section">Free Counselling</a></li>
+            <li><a href="#programmes">Explore Programmes</a></li>
+            <li><a href="#admission-process">Admission Guide</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--contact">
+          <h4>Counselling Desk</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <span>Phone</span>
+              <a href="tel:+918748034720">+91 87480 34720</a>
+            </li>
+            <li>
+              <span>WhatsApp</span>
+              <a href="https://wa.me/918431867374?text=Hi%2C%20I%20would%20like%20admission%20guidance%20for%20Amity%20Online%20programmes." target="_blank" rel="noopener noreferrer">+91 84318 67374</a>
+            </li>
+            <li>
+              <span>Email</span>
+              <a href="mailto:careeradvisor@megaryse.com">careeradvisor@megaryse.com</a>
+            </li>
+            <li>
+              <span>Office</span>
+              <span>Bengaluru, India</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> Independent Admission Counselling. All rights reserved.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">
+          <span>Back to top</span>
+          <span aria-hidden="true">&uarr;</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Programme Comparison Tray & Drawer -->
+  <div class="compare-tray" id="compare-tray" hidden role="region" aria-label="Selected programmes for comparison">
+    <div class="container compare-tray__inner">
+      <div class="compare-tray__info">
+        <strong id="compare-count">0 selected</strong>
+        <span id="compare-names">Select up to 3 programmes to compare</span>
+      </div>
+      <div class="compare-tray__actions">
+        <button type="button" class="btn btn-outline btn-sm" id="compare-clear-btn">Clear</button>
+        <button type="button" class="btn btn-accent btn-sm" id="compare-open-btn" disabled>Compare Now</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="compare-modal" id="compare-modal" hidden role="dialog" aria-modal="true" aria-labelledby="compare-modal-title">
+    <div class="compare-modal__box">
+      <div class="compare-modal__header">
+        <div>
+          <span class="section-eyebrow">Side-by-Side Comparison</span>
+          <h3 id="compare-modal-title">Compare Selected Programmes</h3>
+        </div>
+        <button type="button" class="compare-modal__close" id="compare-close-btn" aria-label="Close comparison">&times;</button>
+      </div>
+      <div class="compare-table-wrap" id="compare-table-wrap"></div>
+    </div>
+  </div>
+
+  <!-- Copy Toast Notification -->
+  <div class="toast" id="copy-toast" hidden role="status" aria-live="polite"></div>
+
+  <!-- Floating Bottom-Left Circular Call & WhatsApp Buttons -->
+  <div class="floating-contact-dock" aria-label="Quick Contact Actions">
+    <a
+      href="tel:+918748034720"
+      class="floating-circle floating-circle--call"
+      aria-label="Call Counselling Desk at +91 87480 34720"
+      title="Call +91 87480 34720"
+    >
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+    </a>
+
+    <a
+      href="https://wa.me/918431867374?text=Hi%2C%20I%20would%20like%20admission%20guidance%20for%20Amity%20Online%20programmes."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-circle floating-circle--whatsapp"
+      aria-label="Chat on WhatsApp at +91 84318 67374"
+      title="WhatsApp +91 84318 67374"
+    >
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+        <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.36-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2.01.89 2.15.07.15.12.32.02.51-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.97 1.09.97 2.01 1.28 2.3 1.42.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z"/>
+      </svg>
+    </a>
+  </div>
+
+  <script src="./script.js?v=4"></script>
+</body>
+</html>

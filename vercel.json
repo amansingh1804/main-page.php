@@ -6,27 +6,55 @@
   },
   "routes": [
     {
+      "src": "/(amity|amityprograms)/(styles\\.css|script\\.js)$",
+      "dest": "/amity/amityprograms/$2"
+    },
+    {
+      "src": "/(amity|amityprograms)/assets/(.*)",
+      "dest": "/amity/amityprograms/assets/$2"
+    },
+    {
+      "src": "/(styles\\.css|script\\.js)$",
+      "dest": "/amity/amityprograms/$1"
+    },
+    {
+      "src": "/assets/(.*)",
+      "dest": "/amity/amityprograms/assets/$1"
+    },
+    {
+      "src": "/(amity|amityprograms)(/index\\.html|/)?$",
+      "dest": "/amity/amityprograms/index.html"
+    },
+    {
+      "src": "/vit/images/(.*)",
+      "dest": "/vit/images/$1"
+    },
+    {
       "src": "/images/(.*)",
-      "dest": "/images/$1"
+      "dest": "/vit/images/$1"
     },
     {
       "src": "/api/images/(.*)",
-      "dest": "/images/$1"
+      "dest": "/vit/images/$1"
     },
     {
-      "src": "/(vit-online-mba|MBA)(\\.php)?$",
+      "src": "/(?:vit/)?(vit-online-mba|MBA)(\\.php)?$",
       "dest": "/api/MBA.php"
     },
     {
-      "src": "/(vit-online-mca|MCA)(\\.php)?$",
+      "src": "/(?:vit/)?(vit-online-mca|MCA)(\\.php)?$",
       "dest": "/api/MCA.php"
     },
     {
-      "src": "/(vit-online-mcds|vit-online-msds|MsDS)(\\.php)?$",
+      "src": "/(?:vit/)?(vit-online-mcds|vit-online-msds|MsDS)(\\.php)?$",
       "dest": "/api/MsDS.php"
     },
     {
-      "src": "/(vit|index)(\\.php)?$",
+      "src": "/(?:vit/)?(vit|index)(\\.php)?$",
+      "dest": "/api/index.php"
+    },
+    {
+      "src": "/vit/?$",
       "dest": "/api/index.php"
     },
     {

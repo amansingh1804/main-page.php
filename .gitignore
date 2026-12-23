@@ -1,9 +1,13 @@
-# Ignore HTML preview files
-*.html
+# Ignore root HTML preview files (keep amity/amityprograms/index.html)
+/*.html
 preview/
 
 # Ignore Documentation PDFs
 *.pdf
 
-# Ignore duplicate subfolder
+# Ignore duplicate subfolder & OS/Office temp files
 php files/
+~$*.xlsx
+~$*.docx
+.DS_Store
+Thumbs.db

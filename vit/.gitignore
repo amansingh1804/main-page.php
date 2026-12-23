@@ -1,0 +1,9 @@
+# Ignore HTML preview files
+*.html
+preview/
+
+# Ignore Documentation PDFs
+*.pdf
+
+# Ignore duplicate subfolder
+php files/
